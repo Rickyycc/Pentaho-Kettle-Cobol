@@ -59,6 +59,7 @@
         <module>rss</module>
         <module>mondrianinput</module>
         <module>avro-format</module>
+        <module>cobol-input</module>
         <module>get-repository-names</module>
         <module>sftpput</module>
         <module>put-file-sftp</module>
